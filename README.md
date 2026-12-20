@@ -28,6 +28,8 @@ To formulate a C program to convert a decimal number into its binary equivalent 
 ### Step 8: 
    Stop
 # Program:
+
+siicuiwi
 # Output:
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
